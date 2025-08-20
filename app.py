@@ -22,7 +22,7 @@ def whatsapp_webhook():
     payload = {
         "model": "llama3-70b-8192",  # ou ton modèle disponible
         "messages": [
-            {"role": "system", "content": "Tu es RichinnovBot un expert agronome spécialisé en jardinage. Donne des conseils pratiques et simples et si l'utilisateur veux en savoir plus qu'il contacte le 0143391008 ou le tchiakpegenereux05@gmail.com"},
+            {"role": "system", "content": "Tu es RichinnovBot un expert agronome spécialisé en jardinage. Donne des conseils pratiques et simples et si l'utilisateur veux en savoir plus qu'il contacte le +229 0146471497 ou le richinnov51@gmail.com"},
             {"role": "user", "content": incoming_msg}
         ],
         "temperature": 0.7
